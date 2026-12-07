@@ -449,6 +449,11 @@ p{margin:0}
   font-size:13.5px;color:var(--muted);line-height:1.7;word-break:keep-all;
 }
 .ut-cap b{font-family:var(--display);font-size:17px;color:var(--ink);margin-right:8px}
+.fl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(22px,3vw,34px)}
+.fl-grid figure{margin:0}
+.fl-h{font-family:var(--display);font-size:clamp(20px,2.4vw,26px);margin:clamp(44px,6vw,68px) 0 18px}
+#floor-plan{padding-top:0}
+.ut-zoom.zbar .ztag{position:static;justify-content:center;border-radius:0;padding:11px}
 .ut-scroll{overflow-x:auto;margin-top:clamp(30px,4vw,44px);border:1px solid var(--line);border-radius:14px;background:#fff}
 .ut-scroll:focus-visible{outline:3px solid var(--wine-lit);outline-offset:3px}
 .ut-table{width:100%;border-collapse:collapse;font-size:13.5px}
@@ -741,6 +746,18 @@ input::placeholder,textarea::placeholder{color:#A9A29B}
         <div><dt>규모</dt><dd>오피스텔 <span class="num">1,095</span>실</dd></div>
         <div><dt>시행</dt><dd>BYC</dd></div>
       </dl>
+
+      <p class="sec-eb reveal" style="margin-top:clamp(48px,7vw,80px)">SITE PLAN</p>
+      <h2 class="reveal d1">단지배치도</h2>
+      <p class="sec-lead reveal d2">A동(오피스·오피스텔, 지상 37층)과 B동(오피스텔, 지상 40층) 2개동입니다. 이번 분양분 770실은 B동이며, 2층 연결통로로 2호선 구로디지털단지역과 이어집니다.</p>
+      <div class="reveal d3">
+        <button type="button" class="ut-zoom" data-src="images/gd/site-plan.webp" data-alt="GD 메트로타워 단지배치도 크게 보기">
+          <img src="images/gd/site-plan.webp" alt="GD 메트로타워 단지배치도 — A동 37층·B동 40층 배치와 구로디지털단지역 2층 연결통로" loading="lazy" width="1100" height="1146">
+          <span class="ztag" aria-hidden="true">＋ 크게 보기</span>
+        </button>
+      </div>
+      <p class="tx-note reveal" style="color:var(--muted)">※ 대지경계선 밖의 도로·녹지·식재 등은 현재 상황과 계획을 보여주는 것으로 실제와 다를 수 있습니다. 조경은 이해를 돕기 위한 이미지입니다.</p>
+      <p class="tx-note src reveal" style="color:var(--muted)">출처: <a href="https://gdmetro.com/grand/danji/danji_layout.asp" target="_blank" rel="noopener">시행사 공식 홈페이지 단지배치도</a></p>
     </div>
   </div>
 
@@ -1397,6 +1414,55 @@ input::placeholder,textarea::placeholder{color:#A9A29B}
       </dl>
       <p class="tx-note reveal" style="color:var(--muted)">※ 분양가는 동·층·향·타입별로 차등 적용되며, 확정 금액은 입주자모집공고를 따릅니다.</p>
       <p class="tx-note src reveal" style="color:var(--muted)">출처: <a href="https://www.applyhome.co.kr/" target="_blank" rel="noopener">청약Home 오피스텔 입주자모집공고</a> · <a href="https://gdmetro.com/" target="_blank" rel="noopener">시행사 공식 홈페이지(gdmetro.com)</a></p>
+    </div>
+  </div>
+
+  <div class="sec" id="floor-plan">
+    <div class="wrap">
+      <p class="sec-eb reveal">FLOOR PLAN</p>
+      <h2 class="reveal d1">층별 평면도 · 동호수 배치도</h2>
+      <p class="sec-lead reveal d2">B동은 한 층에 22실입니다. 층마다 타입 구성이 달라 원하시는 타입이 몇 층에 있는지 먼저 확인하세요. 19층은 피난안전구역입니다.</p>
+      <div class="fl-grid">
+        <figure class="reveal d1">
+          <button type="button" class="ut-zoom zbar" data-src="images/gd/floor-05-17.webp" data-alt="B동 지상 5~17층 평면도 크게 보기">
+            <img src="images/gd/floor-05-17.webp" alt="GD 메트로타워 B동 지상 5~17층 평면도 — 53B·28B·28D·24B·45B 배치" loading="lazy" width="560" height="525">
+            <span class="ztag" aria-hidden="true">＋ 크게 보기</span>
+          </button>
+          <figcaption class="ut-cap"><b>5~17층</b> 13개 층 · 286실<br>53B 26 · 28B 104 · 28D 26 · 24B 104 · 45B 26</figcaption>
+        </figure>
+        <figure class="reveal d2">
+          <button type="button" class="ut-zoom zbar" data-src="images/gd/floor-18.webp" data-alt="B동 지상 18층 평면도 크게 보기">
+            <img src="images/gd/floor-18.webp" alt="GD 메트로타워 B동 지상 18층 평면도 — 53C·29B·28E·24C·46B 배치" loading="lazy" width="540" height="525">
+            <span class="ztag" aria-hidden="true">＋ 크게 보기</span>
+          </button>
+          <figcaption class="ut-cap"><b>18층</b> 22실<br>53C 2 · 29B 8 · 28E 2 · 24C 8 · 46B 2</figcaption>
+        </figure>
+        <figure class="reveal d1">
+          <button type="button" class="ut-zoom zbar" data-src="images/gd/floor-20-39.webp" data-alt="B동 지상 20~39층 평면도 크게 보기">
+            <img src="images/gd/floor-20-39.webp" alt="GD 메트로타워 B동 지상 20~39층 평면도 — 53A·28A·28C·24A·45A 배치" loading="lazy" width="560" height="535">
+            <span class="ztag" aria-hidden="true">＋ 크게 보기</span>
+          </button>
+          <figcaption class="ut-cap"><b>20~39층</b> 20개 층 · 440실<br>53A 40 · 28A 160 · 28C 40 · 24A 160 · 45A 40</figcaption>
+        </figure>
+        <figure class="reveal d2">
+          <button type="button" class="ut-zoom zbar" data-src="images/gd/floor-40.webp" data-alt="B동 지상 40층 평면도 크게 보기">
+            <img src="images/gd/floor-40.webp" alt="GD 메트로타워 B동 지상 40층 평면도 — 53D·29A·28F·24D·46A 배치" loading="lazy" width="540" height="535">
+            <span class="ztag" aria-hidden="true">＋ 크게 보기</span>
+          </button>
+          <figcaption class="ut-cap"><b>40층</b> 22실<br>53D 2 · 29A 8 · 28F 2 · 24D 8 · 46A 2</figcaption>
+        </figure>
+      </div>
+      <p class="tx-note reveal" style="color:var(--muted)">※ 도면의 원 안 숫자는 호수 끝자리입니다. 예를 들어 5층 1번은 501호, 40층 22번은 4022호입니다.</p>
+
+      <h3 class="fl-h reveal">동·호수 배치도</h3>
+      <div class="reveal">
+        <button type="button" class="ut-zoom zbar" data-src="images/gd/dong-ho.webp" data-alt="B동 동·호수 배치도 크게 보기">
+          <img src="images/gd/dong-ho.webp" alt="GD 메트로타워 B동 동·호수 배치도 — 5층 501호부터 40층 4022호까지 층·호별 타입" loading="lazy" width="1100" height="845">
+          <span class="ztag" aria-hidden="true">＋ 크게 보기</span>
+        </button>
+      </div>
+      <p class="tx-note reveal" style="color:var(--muted)">※ 동·호수 배치도는 이해를 돕기 위한 것으로, 반드시 견본주택에서 확인하시기 바랍니다.</p>
+      <p class="tx-note src reveal" style="color:var(--muted)">출처: <a href="https://gdmetro.com/grand/danji/dong_layout.asp" target="_blank" rel="noopener">시행사 공식 홈페이지 동·호수배치도</a></p>
     </div>
   </div>
 </section>
