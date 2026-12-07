@@ -667,6 +667,13 @@ input::placeholder,textarea::placeholder{color:#A9A29B}
   .route-bar i{width:100%}
   .hero-bg>img{animation:none;transform:none}
 }
+/* 검색: H1 에 현장명, 출처 링크, 푸터 하위 페이지 */
+.hero h1 .h1-site{display:block;font-family:var(--sans);font-size:clamp(15px,1.7vw,19px);font-weight:600;letter-spacing:.06em;line-height:1.4;margin-bottom:12px;opacity:.9}
+.src a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.src a:hover,.src a:focus-visible{opacity:.75}
+.ftr-links{font-size:13px;line-height:1.9;margin:22px 0 0;opacity:.85}
+.ftr-links a{color:inherit;text-decoration:underline;text-underline-offset:3px;margin:0 3px}
+.ftr-links a:hover,.ftr-links a:focus-visible{opacity:.7}
 </style>
 </head>
 <body>
@@ -707,7 +714,7 @@ input::placeholder,textarea::placeholder{color:#A9A29B}
     </div>
     <div class="hero-in">
       <p class="hero-eb">YEONGDEUNGPO · DAERIM</p>
-      <h1>역에서 내려<br><em>걸어 나가지 않습니다</em></h1>
+      <h1><span class="h1-site">GD 메트로타워</span>역에서 내려<br><em>걸어 나가지 않습니다</em></h1>
       <p class="hero-sub">2호선 구로디지털단지역과 직통연결. G밸리 한가운데 들어서는 지상 40층 트윈타워, 오피스텔 1,095실.</p>
       <div class="hero-stats">
         <div class="hero-stat"><b class="num" data-count="40">40<small>층</small></b><span>지상 최고층</span></div>
@@ -1389,6 +1396,7 @@ input::placeholder,textarea::placeholder{color:#A9A29B}
         <div><dt>분양가</dt><dd><a href="tel:1555-1087" style="color:var(--wine);text-decoration:none">문의 <span class="num">1555-1087</span></a></dd></div>
       </dl>
       <p class="tx-note reveal" style="color:var(--muted)">※ 분양가는 동·층·향·타입별로 차등 적용되며, 확정 금액은 입주자모집공고를 따릅니다.</p>
+      <p class="tx-note src reveal" style="color:var(--muted)">출처: <a href="https://www.applyhome.co.kr/" target="_blank" rel="noopener">청약Home 오피스텔 입주자모집공고</a> · <a href="https://gdmetro.com/" target="_blank" rel="noopener">시행사 공식 홈페이지(gdmetro.com)</a></p>
     </div>
   </div>
 </section>
@@ -1562,6 +1570,7 @@ input::placeholder,textarea::placeholder{color:#A9A29B}
       <span>휴대전화 <a href="tel:010-4257-6655" class="nb" style="color:var(--cream)">010-4257-6655</a></span>
     </div>
 
+    <nav class="ftr-links" aria-label="GD 메트로타워 안내">현장 안내 — <a href="/location/">입지환경</a> · <a href="/premium/">프리미엄</a> · <a href="/unit/">평면도·호실</a> · <a href="/guide/">청약안내</a> · <a href="/contact/">견본주택·방문예약</a></nav>
     <div class="ftr-note">
       본 사이트의 내용은 시행사 공식 자료를 기준으로 작성되었으며, 인허가 및 설계 과정에서 변경될 수 있습니다.
       사진은 이미지컷으로 실제와 다를 수 있습니다. 청약 자격·분양가·일정 등 정확한 내용은
