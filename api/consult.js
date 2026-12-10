@@ -96,7 +96,7 @@ module.exports = async (req, res) => {
             </table>
             <p style="margin-top:20px;color:#8F715F;font-size:12px;">
               GD 메트로타워 분양 안내 ·
-              <a href="https://gd-metro.vercel.app" style="color:#680001;">홈페이지 바로가기</a>
+              <a href="https://gd-metro.timeszip.com" style="color:#680001;">홈페이지 바로가기</a>
             </p>
           </div>
         `

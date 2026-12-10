@@ -33,4 +33,4 @@ Allow: /
 User-agent: Daum
 Allow: /
 
-Sitemap: https://gd-metro.vercel.app/sitemap.xml
+Sitemap: https://gd-metro.timeszip.com/sitemap.xml
